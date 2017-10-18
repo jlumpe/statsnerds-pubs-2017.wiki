@@ -27,3 +27,8 @@
     * Original barcode sequencing data FASTQ files 1-3.
   * `R?_sample200x.fastq`
     * Subsampled versions of above. Randomly subsampled approximately 1 in 200 reads from each (the same combination was taken from each file so they still match up).
+
+## `notebooks/`
+
+* `barcode_read_processing_example.ipynb`
+  * Example notebook that reads in a subset of read triplets from 3 files in parallel and calculates mean quality scores for them.
