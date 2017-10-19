@@ -2,7 +2,7 @@
 
 ## `data/`
 
-* `asyn_mutations.pkl`
+* `TWIST_mutations.pkl`
   * TWIST results
   * pickled list of tuples (residue number, codon)
 * `mapped_headers.txt`
